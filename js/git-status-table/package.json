@@ -1,0 +1,17 @@
+{
+  "name": "git-status-table",
+  "version": "0.0.0",
+  "description": "Git Status Table",
+  "author": "PatEvs",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cli-table": "^0.3.11",
+    "colors": "^1.4.0",
+    "node-emoji": "^2.2.0"
+  }
+}
